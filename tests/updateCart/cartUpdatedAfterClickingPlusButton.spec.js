@@ -25,5 +25,5 @@ test('Assert cart updated correctly after clicking plus for drinks', async ({
   await cartPage.assertCappuccinoTotalCostContainsCorrectText(priceFormatStr(COFFEE_PRICES.cappuccino * 2));
   await cartPage.assertEspressoTotalCostContainsCorrectText(priceFormatStr(COFFEE_PRICES.espresso * 2));
 
-  await cartPage.assertTotalCheckoutContainsValue(totalPriceFormatStr(COFFEE_PRICES.cappuccino * 2 + COFFEE_PRICES.espresso * 2));
+  await cartPage.assertTotalCheckoutContainsValue(totalPriceFormatStr(COFFEE_PRICES.cappuccino + COFFEE_PRICES.espresso, 2));
 });
